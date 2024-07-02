@@ -4,7 +4,7 @@ export default async function Layout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="w-[300px] h-dvh m-auto flex flex-col items-start justify-center">
+    <div className="m-auto flex h-dvh w-[300px] flex-col items-start justify-center">
       {children}
     </div>
   );
